@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="272" viewBox="0 0 1120 272" role="img" aria-label="Project Memory · 在同一个 Codex 项目里，让新对话接着上次的决定继续。">
+<defs>
+ <linearGradient id="bg" x2="1" y2=".2"><stop stop-color="#0b1929"/><stop offset=".65" stop-color="#102e3a"/><stop offset="1" stop-color="#06373b"/></linearGradient>
+ <radialGradient id="h"><stop stop-color="#10bd98" stop-opacity=".5"/><stop offset="1" stop-color="#10bd98" stop-opacity="0"/></radialGradient>
+ <linearGradient id="tile" x2=".85" y2="1"><stop stop-color="#2ab4a2"/><stop offset="1" stop-color="#046056"/></linearGradient>
+ <linearGradient id="top" x1="0" x2="1" y2=".6"><stop stop-color="#2bbbaf"/><stop offset="1" stop-color="#087674"/></linearGradient>
+ <linearGradient id="back" x1="0" x2="1" y2=".7"><stop stop-color="#12646b"/><stop offset="1" stop-color="#0e354c"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#46ddc4"/><stop offset=".5" stop-color="#baffea"/><stop offset="1" stop-color="#46ddc4"/></linearGradient>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#78d6ca" opacity=".26"/></pattern>
+ <clipPath id="clip"><rect width="1120" height="272" rx="21"/></clipPath>
+ <path id="sheet" d="M-113 7 Q-126 0 -113 -7 L-12 -58 Q0 -64 12 -58 L113 -7 Q126 0 113 7 L12 58 Q0 64 -12 58Z"/>
+ <g id="node" fill="#99ffe3"><circle r="10" opacity=".15"/><circle r="4"/></g>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1120" height="272" fill="url(#bg)"/>
+ <ellipse cx="870" cy="120" rx="305" ry="245" fill="url(#h)"/>
+ <rect x="632" width="488" height="272" fill="url(#dots)"/>
+ <g fill="none" stroke="#79eed3" stroke-width="1.6" stroke-linecap="round">
+  <path opacity=".38" d="M596 197l73-37h77l72-37m102-7 83-43h57l77-39M669 37l73 37h73M930 162l77 40h52l64 33"/>
+  <path opacity=".5" stroke-dasharray="4 7" d="M634 248l85-43h66l65-32m53-30 96-18h37l104-55M741 292l114-58 112 58M824 81l-89-46h-36"/>
+ </g>
+ <use href="#node" x="669" y="160"/><use href="#node" x="1003" y="73"/><use href="#node" x="1059" y="202"/><use href="#node" x="719" y="205"/><use href="#node" x="742" y="74"/>
+ <g transform="translate(861 91)" stroke-width="2">
+  <use href="#sheet" y="102" fill="#081f32" opacity=".45"/>
+  <use href="#sheet" y="93" fill="url(#back)" stroke="#26988e"/>
+  <use href="#sheet" y="85" fill="url(#back)" stroke="#57c6bf"/>
+  <use href="#sheet" y="50" fill="url(#back)" stroke="#32ab9d"/>
+  <use href="#sheet" y="42" fill="#157b7d" stroke="#7df7de"/>
+  <use href="#sheet" y="8" fill="#056461" stroke="#3ac3a8"/>
+  <use href="#sheet" fill="url(#top)" stroke="url(#edge)"/>
+  <g transform="matrix(1 .5 -1 .5 0 0)">
+   <path fill="#e1fff7" d="M-30-29H30Q40-29 40-19V13Q40 23 30 23H-7L-25 37V23H-30Q-40 23-40 13V-19Q-40-29-30-29Z"/>
+   <path d="M-21-10h42M-21 4H7" stroke="#117c76" stroke-width="6" stroke-linecap="round"/>
+  </g>
+ </g>
+ <g transform="translate(51 43)">
+  <rect width="42" height="42" rx="10.5" fill="url(#tile)"/>
+  <path fill="white" d="M6 15l15-7 15 7-15 7Z"/>
+  <path d="M7 21l14 7 14-7" stroke="#aff6e9" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M7 27l14 7 14-7" stroke="#5ee4ce" stroke-width="3" stroke-linecap="round" fill="none"/>
+ </g>
+ <g font-family="Segoe UI,Arial,Microsoft YaHei,sans-serif">
+  <text x="108" y="71" font-weight="600" font-size="17" fill="#87e4d1" letter-spacing="3">CODEX PLUGIN</text>
+  <text x="48" y="157" font-size="69" font-weight="700" letter-spacing="-2.6" fill="#f5fffd">Project Memory</text>
+  <text x="51" y="213" font-size="25" fill="#c6e6e8" font-family="Microsoft YaHei UI,PingFang SC,Noto Sans CJK SC,sans-serif">同一个项目，新对话也记得上次的决定。</text>
+ </g>
+</g></svg>
